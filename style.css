@@ -19,7 +19,7 @@
 .card .image-box{
     position: relative; /*Para posicionar el overlay*/
     width: 100%; 
-    height: 200px;
+    height: 100%;
     overflow: hidden; /*Oculta lo que se salga del contenedor*/
     border-radius: 12px; /*Esquinas suaves*/
 }
