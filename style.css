@@ -4,3 +4,13 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+/*Estilos generales de la card*/
+.card{
+    background-color: #f5f5f5; /*Gris suave*/
+    width: 300px; /*Tamaño estandar de una card*/
+    padding: 16px; /*Espacio interno*/
+    border-radius: 12px; /*Esquinas suaves*/
+    display: block; /*No se usa el flex ni grid*/
+    margin: 20px auto; /*Centrado vertical*/
+}
