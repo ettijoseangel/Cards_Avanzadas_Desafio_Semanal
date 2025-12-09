@@ -14,3 +14,12 @@
     display: block; /*No se usa el flex ni grid*/
     margin: 20px auto; /*Centrado vertical*/
 }
+
+/*Estilos para la imagen*/
+.card .image-box{
+    position: relative; /*Para posicionar el overlay*/
+    width: 100%; 
+    height: 180px;
+    overflow: hidden; /*Oculta lo que se salga del contenedor*/
+    border-radius: 12px; /*Esquinas suaves*/
+}
