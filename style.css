@@ -41,8 +41,15 @@
 }
 
 /*Estilos para la informacion que contiene la Card*/
+/*Titulo principal de la card*/
 .card .info h2{
     font-size: 18px;
     font-weight: 600;
+}
+
+/*Descripcion de la card*/
+.card .info p{
+    font-size: 14px;
+    color: #555; 
 }
 
