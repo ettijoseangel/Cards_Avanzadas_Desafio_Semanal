@@ -13,6 +13,7 @@
     border-radius: 12px; /*Esquinas suaves*/
     display: block; /*No se usa el flex ni grid*/
     margin: 20px auto; /*Centrado vertical*/
+    font-family: 'Archivo Black', sans-serif; /*Fuente desde Google Fonts*/
 }
 
 /*Estilos para la imagen*/
@@ -38,3 +39,10 @@
     right: 10px;
     font-size: 30px;
 }
+
+/*Estilos para la informacion que contiene la Card*/
+.card .info h2{
+    font-size: 18px;
+    font-weight: 600;
+}
+
